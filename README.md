@@ -29,6 +29,6 @@ The project generates 13 plots to visualize gravity variations and compare regio
 
 ## Author
 
-Juan de la Cruz — Geophysical Engineering student.
+Juan Manuel de la Cruz — Geophysical Engineering student.
 
 Open to feedback to improve my geophysics and Python skills.
