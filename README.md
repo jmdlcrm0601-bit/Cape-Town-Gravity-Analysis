@@ -37,31 +37,33 @@ Run the Python script:
 
 ## Results
 
-The script generates 13 plots, including one duplicate of the degree-2 residual field. The 12 unique plots are available in the [results folder](results/).
+The script generates 13 plots, including one duplicate of the degree-2 residual field. The main results and additional plots are shown below.
 
 ### Bouguer Gravity Disturbance
 
-![Bouguer Gravity Disturbance](results/bouguer_gravity_disturbance.png)
+![Bouguer Gravity Disturbance](Bouguer%20gravity%20disturbance.png)
 
 ### Regional Gravity Field (Degree 2)
 
-![Regional Gravity Field](results/regional_field_degree_2.png)
+![Regional Gravity Field](Regional%20Bouguer%20gravity%20disturbance%20%28degree%202%20polynomial%29.png)
 
 ### Residual Gravity Field (Degree 2)
 
-![Residual Gravity Field](results/residual_field_degree_2.png)
+![Residual Gravity Field](Residual%20Bouguer%20gravity%20disturbance%20%28degree%202%20polynomial%29.png)
 
 ### Additional Plots
 
-- [Absolute gravity](results/absolute_gravity.png)
-- [Station elevations](results/station_elevations.png)
-- [Normal gravity vs. latitude](results/normal_gravity_vs_latitude.png)
-- [Normal gravity vs. latitude and height](results/normal_gravity_vs_latitude_and_height.png)
-- [Normal gravity at stations](results/normal_gravity_at_stations.png)
-- [Gravity disturbance](results/gravity_disturbance.png)
-- [Residual field – degree 1](results/residual_field_degree_1.png)
-- [Residual field – degree 3](results/residual_field_degree_3.png)
-- [Residual field – degree 4](results/residual_field_degree_4.png)
+- [Absolute gravity](Absolute_gravity.png)
+- [Station elevations](Station%20elevations.png)
+- [Normal gravity vs. latitude](Normal%20gravity%20as%20a%20function%20of%20latitude.png)
+- [Normal gravity vs. latitude and height](Normal%20gravity%20as%20a%20function%20of%20latitude%20and%20height.png)
+- [Normal gravity at stations](Normal%20gravity%20at%20the%20stations.png)
+- [Gravity disturbance](Difference%20between%20observed%20and%20normal%20gravity.png)
+- [Residual field – degree 1](Residual%201.png)
+- [Residual field – degree 2 (duplicate)](Residual%202.png)
+- [Residual field – degree 3](Residual%203.png)
+- [Residual field – degree 4](Residual%204.png)
+
 
 
 ## Author
