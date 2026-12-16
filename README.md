@@ -23,6 +23,18 @@ Final project for my Gravimetric Prospecting course, focused on gravity data pro
 
 Cape Town, South Africa.
 
+## Installation and Usage
+
+Install the required libraries:
+
+`pip install -r requirements.txt`
+
+Place `cape-town-survey-absolute.csv` in the project directory.
+
+Run the Python script:
+
+`python Proyecto_gravi_EN.py`
+
 ## Results
 
 The project generates 13 plots to visualize gravity variations and compare regional and residual fields.
